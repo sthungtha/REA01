@@ -1,0 +1,67 @@
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Global Styles */
+body {
+  @apply bg-gray-100 dark:bg-gray-900 dark:text-white;
+}
+
+/* Header */
+#header {
+  @apply text-center my-12;
+}
+
+#header img {
+  @apply w-20 h-20 object-contain;
+}
+
+#header h1 {
+  @apply text-2xl font-bold;
+}
+
+/* User Input Section */
+#user-input {
+  @apply p-4 max-w-md mx-auto rounded bg-gray-800 text-white dark:bg-gray-700;
+}
+
+.input-group {
+  @apply flex justify-between gap-4 mb-2;
+}
+
+.input-group label {
+  @apply font-bold;
+}
+
+.input-group input {
+  @apply w-40 p-2 border border-gray-300 rounded text-black;
+}
+
+/* Table */
+table {
+  @apply w-full border-collapse mt-8;
+}
+
+th {
+  @apply bg-gray-200 dark:bg-gray-700 font-bold p-2 text-right;
+}
+
+td {
+  @apply border border-gray-300 p-2 text-right dark:border-gray-600;
+}
+
+tr:nth-child(even) {
+  @apply bg-gray-50 dark:bg-gray-800;
+}
+
+tr:nth-child(odd) {
+  @apply bg-white dark:bg-gray-900;
+}
+
+/* Buttons */
+button {
+  @apply block mx-auto mt-4 h-10 w-48 bg-gray-800 text-white font-bold rounded hover:bg-gray-600 active:translate-x-1;
+}
+
+

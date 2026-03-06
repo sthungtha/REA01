@@ -1,0 +1,5 @@
+﻿.movie-card { width:200px; display:block; color:inherit; text-decoration:none; border-radius:8px; overflow:hidden; background:#222; }
+.movie-image { width:100%; height:300px; object-fit:cover; display:block; }
+.movie-details { padding:8px; }
+.movie-name { margin:0; font-size:16px; color:#fff; }
+.movie-meta { display:flex; justify-content:space-between; color:#ddd; font-size:12px; margin-top:6px; }

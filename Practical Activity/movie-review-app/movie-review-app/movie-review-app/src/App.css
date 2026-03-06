@@ -1,0 +1,4 @@
+﻿:root { --bg:#0b0b0b; --muted:#bdbdbd; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--muted); }
+.app-root { min-height:100vh; }
+.main-content { padding:20px; }
